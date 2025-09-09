@@ -134,7 +134,7 @@ export GEMINI_API_KEY=your_key_here
 - macOS (Homebrew): `brew install cairo`
 - or Conda: `conda install -y -c conda-forge cairo`
 
-## Storage (committable by default)
+## Storage
 - Registry: `lucide/registry.json` (repo-local)
 - SVGs: `lucide/icons/*.svg` (created at first use)
 - Override with `LUCIDE_HOME=/custom/path` if desired; falls back to `~/.lucide` if not in a repo
