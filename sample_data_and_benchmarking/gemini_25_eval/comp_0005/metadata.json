@@ -1,0 +1,120 @@
+{
+  "config": {
+    "canvas_width": 1024,
+    "canvas_height": 1024,
+    "min_icon_px": 100,
+    "max_icon_px": 356,
+    "max_icons": 9,
+    "header_height": 72,
+    "background_rgba": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "guidance_enabled": true,
+    "guidance_height": 40,
+    "guidance_text": "EDIT BELOW HERE ONLY",
+    "heading_enabled": true,
+    "heading_height": 36,
+    "heading_text": "GUIDANCE FOR COLORING",
+    "sample_enabled": true,
+    "sample_height": 90,
+    "sample_fill_rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "items": [
+    {
+      "name": "flower",
+      "x": 584,
+      "y": 632,
+      "size": 194
+    },
+    {
+      "name": "paw-print",
+      "x": 33,
+      "y": 499,
+      "size": 292
+    },
+    {
+      "name": "egg",
+      "x": 515,
+      "y": 258,
+      "size": 226
+    },
+    {
+      "name": "panda",
+      "x": 3,
+      "y": 311,
+      "size": 158
+    },
+    {
+      "name": "cat",
+      "x": 782,
+      "y": 448,
+      "size": 221
+    },
+    {
+      "name": "beer",
+      "x": 124,
+      "y": 797,
+      "size": 192
+    },
+    {
+      "name": "leaf",
+      "x": 243,
+      "y": 363,
+      "size": 118
+    }
+  ],
+  "base": "simple_benchmark_dataset/comp_0005/base.png",
+  "instructions": [
+    {
+      "text": "make the panda green - fill only - keep the outline black",
+      "icon": "panda",
+      "color_name": "green",
+      "color_rgb": [
+        0,
+        255,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0005/target_00.png"
+    },
+    {
+      "text": "make the beer green - fill only - keep the outline black",
+      "icon": "beer",
+      "color_name": "green",
+      "color_rgb": [
+        0,
+        255,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0005/target_01.png"
+    },
+    {
+      "text": "make the egg green - fill only - keep the outline black",
+      "icon": "egg",
+      "color_name": "green",
+      "color_rgb": [
+        0,
+        255,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0005/target_02.png"
+    },
+    {
+      "text": "make the paw-print orange - fill only - keep the outline black",
+      "icon": "paw-print",
+      "color_name": "orange",
+      "color_rgb": [
+        255,
+        165,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0005/target_03.png"
+    }
+  ]
+}

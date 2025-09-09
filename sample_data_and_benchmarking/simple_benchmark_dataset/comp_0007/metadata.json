@@ -1,0 +1,120 @@
+{
+  "config": {
+    "canvas_width": 1024,
+    "canvas_height": 1024,
+    "min_icon_px": 100,
+    "max_icon_px": 356,
+    "max_icons": 9,
+    "header_height": 72,
+    "background_rgba": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "guidance_enabled": true,
+    "guidance_height": 40,
+    "guidance_text": "EDIT BELOW HERE ONLY",
+    "heading_enabled": true,
+    "heading_height": 36,
+    "heading_text": "GUIDANCE FOR COLORING",
+    "sample_enabled": true,
+    "sample_height": 90,
+    "sample_fill_rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "items": [
+    {
+      "name": "egg",
+      "x": 140,
+      "y": 405,
+      "size": 141
+    },
+    {
+      "name": "panda",
+      "x": 455,
+      "y": 503,
+      "size": 313
+    },
+    {
+      "name": "leaf",
+      "x": 23,
+      "y": 617,
+      "size": 274
+    },
+    {
+      "name": "apple",
+      "x": 770,
+      "y": 535,
+      "size": 247
+    },
+    {
+      "name": "carrot",
+      "x": 440,
+      "y": 240,
+      "size": 260
+    },
+    {
+      "name": "cat",
+      "x": 308,
+      "y": 857,
+      "size": 161
+    },
+    {
+      "name": "snail",
+      "x": 762,
+      "y": 250,
+      "size": 162
+    }
+  ],
+  "base": "simple_benchmark_dataset/comp_0007/base.png",
+  "instructions": [
+    {
+      "text": "make the cat purple - fill only - keep the outline black",
+      "icon": "cat",
+      "color_name": "purple",
+      "color_rgb": [
+        160,
+        32,
+        240
+      ],
+      "output": "simple_benchmark_dataset/comp_0007/target_00.png"
+    },
+    {
+      "text": "make the egg red - fill only - keep the outline black",
+      "icon": "egg",
+      "color_name": "red",
+      "color_rgb": [
+        255,
+        0,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0007/target_01.png"
+    },
+    {
+      "text": "make the apple yellow - fill only - keep the outline black",
+      "icon": "apple",
+      "color_name": "yellow",
+      "color_rgb": [
+        255,
+        215,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0007/target_02.png"
+    },
+    {
+      "text": "make the leaf orange - fill only - keep the outline black",
+      "icon": "leaf",
+      "color_name": "orange",
+      "color_rgb": [
+        255,
+        165,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0007/target_03.png"
+    }
+  ]
+}

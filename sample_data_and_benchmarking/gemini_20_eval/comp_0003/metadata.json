@@ -1,0 +1,120 @@
+{
+  "config": {
+    "canvas_width": 1024,
+    "canvas_height": 1024,
+    "min_icon_px": 100,
+    "max_icon_px": 356,
+    "max_icons": 9,
+    "header_height": 72,
+    "background_rgba": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "guidance_enabled": true,
+    "guidance_height": 40,
+    "guidance_text": "EDIT BELOW HERE ONLY",
+    "heading_enabled": true,
+    "heading_height": 36,
+    "heading_text": "GUIDANCE FOR COLORING",
+    "sample_enabled": true,
+    "sample_height": 90,
+    "sample_fill_rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "items": [
+    {
+      "name": "worm",
+      "x": 396,
+      "y": 379,
+      "size": 200
+    },
+    {
+      "name": "leaf",
+      "x": 8,
+      "y": 419,
+      "size": 320
+    },
+    {
+      "name": "squirrel",
+      "x": 701,
+      "y": 410,
+      "size": 309
+    },
+    {
+      "name": "fish",
+      "x": 763,
+      "y": 752,
+      "size": 126
+    },
+    {
+      "name": "flower",
+      "x": 432,
+      "y": 597,
+      "size": 247
+    },
+    {
+      "name": "egg",
+      "x": 159,
+      "y": 742,
+      "size": 261
+    },
+    {
+      "name": "bone",
+      "x": 127,
+      "y": 260,
+      "size": 157
+    }
+  ],
+  "base": "simple_benchmark_dataset/comp_0003/base.png",
+  "instructions": [
+    {
+      "text": "make the bone purple - fill only - keep the outline black",
+      "icon": "bone",
+      "color_name": "purple",
+      "color_rgb": [
+        160,
+        32,
+        240
+      ],
+      "output": "simple_benchmark_dataset/comp_0003/target_00.png"
+    },
+    {
+      "text": "make the worm orange - fill only - keep the outline black",
+      "icon": "worm",
+      "color_name": "orange",
+      "color_rgb": [
+        255,
+        165,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0003/target_01.png"
+    },
+    {
+      "text": "make the squirrel orange - fill only - keep the outline black",
+      "icon": "squirrel",
+      "color_name": "orange",
+      "color_rgb": [
+        255,
+        165,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0003/target_02.png"
+    },
+    {
+      "text": "make the flower red - fill only - keep the outline black",
+      "icon": "flower",
+      "color_name": "red",
+      "color_rgb": [
+        255,
+        0,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0003/target_03.png"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "config": {
+    "canvas_width": 1024,
+    "canvas_height": 1024,
+    "min_icon_px": 100,
+    "max_icon_px": 356,
+    "max_icons": 9,
+    "header_height": 72,
+    "background_rgba": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "guidance_enabled": true,
+    "guidance_height": 40,
+    "guidance_text": "EDIT BELOW HERE ONLY",
+    "heading_enabled": true,
+    "heading_height": 36,
+    "heading_text": "GUIDANCE FOR COLORING",
+    "sample_enabled": true,
+    "sample_height": 90,
+    "sample_fill_rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "items": [
+    {
+      "name": "beer",
+      "x": 673,
+      "y": 474,
+      "size": 312
+    },
+    {
+      "name": "plane",
+      "x": 61,
+      "y": 256,
+      "size": 300
+    },
+    {
+      "name": "paw-print",
+      "x": 70,
+      "y": 589,
+      "size": 318
+    },
+    {
+      "name": "car",
+      "x": 419,
+      "y": 621,
+      "size": 221
+    },
+    {
+      "name": "snail",
+      "x": 401,
+      "y": 242,
+      "size": 164
+    },
+    {
+      "name": "bird",
+      "x": 684,
+      "y": 245,
+      "size": 229
+    }
+  ],
+  "base": "simple_benchmark_dataset/comp_0000/base.png",
+  "instructions": [
+    {
+      "text": "make the beer green - fill only - keep the outline black",
+      "icon": "beer",
+      "color_name": "green",
+      "color_rgb": [
+        0,
+        255,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0000/target_00.png"
+    },
+    {
+      "text": "make the paw-print green - fill only - keep the outline black",
+      "icon": "paw-print",
+      "color_name": "green",
+      "color_rgb": [
+        0,
+        255,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0000/target_01.png"
+    },
+    {
+      "text": "make the bird yellow - fill only - keep the outline black",
+      "icon": "bird",
+      "color_name": "yellow",
+      "color_rgb": [
+        255,
+        215,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0000/target_02.png"
+    },
+    {
+      "text": "make the car purple - fill only - keep the outline black",
+      "icon": "car",
+      "color_name": "purple",
+      "color_rgb": [
+        160,
+        32,
+        240
+      ],
+      "output": "simple_benchmark_dataset/comp_0000/target_03.png"
+    }
+  ]
+}

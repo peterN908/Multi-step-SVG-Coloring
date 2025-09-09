@@ -1,0 +1,126 @@
+{
+  "config": {
+    "canvas_width": 1024,
+    "canvas_height": 1024,
+    "min_icon_px": 100,
+    "max_icon_px": 356,
+    "max_icons": 9,
+    "header_height": 72,
+    "background_rgba": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "guidance_enabled": true,
+    "guidance_height": 40,
+    "guidance_text": "EDIT BELOW HERE ONLY",
+    "heading_enabled": true,
+    "heading_height": 36,
+    "heading_text": "GUIDANCE FOR COLORING",
+    "sample_enabled": true,
+    "sample_height": 90,
+    "sample_fill_rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "items": [
+    {
+      "name": "egg",
+      "x": 276,
+      "y": 784,
+      "size": 114
+    },
+    {
+      "name": "plane",
+      "x": 691,
+      "y": 707,
+      "size": 230
+    },
+    {
+      "name": "carrot",
+      "x": 2,
+      "y": 754,
+      "size": 237
+    },
+    {
+      "name": "rabbit",
+      "x": 812,
+      "y": 389,
+      "size": 197
+    },
+    {
+      "name": "fish",
+      "x": 497,
+      "y": 437,
+      "size": 234
+    },
+    {
+      "name": "bone",
+      "x": 51,
+      "y": 276,
+      "size": 350
+    },
+    {
+      "name": "paw-print",
+      "x": 542,
+      "y": 249,
+      "size": 147
+    },
+    {
+      "name": "apple",
+      "x": 412,
+      "y": 729,
+      "size": 211
+    }
+  ],
+  "base": "simple_benchmark_dataset/comp_0006/base.png",
+  "instructions": [
+    {
+      "text": "make the carrot purple - fill only - keep the outline black",
+      "icon": "carrot",
+      "color_name": "purple",
+      "color_rgb": [
+        160,
+        32,
+        240
+      ],
+      "output": "simple_benchmark_dataset/comp_0006/target_00.png"
+    },
+    {
+      "text": "make the fish green - fill only - keep the outline black",
+      "icon": "fish",
+      "color_name": "green",
+      "color_rgb": [
+        0,
+        255,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0006/target_01.png"
+    },
+    {
+      "text": "make the paw-print yellow - fill only - keep the outline black",
+      "icon": "paw-print",
+      "color_name": "yellow",
+      "color_rgb": [
+        255,
+        215,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0006/target_02.png"
+    },
+    {
+      "text": "make the rabbit yellow - fill only - keep the outline black",
+      "icon": "rabbit",
+      "color_name": "yellow",
+      "color_rgb": [
+        255,
+        215,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0006/target_03.png"
+    }
+  ]
+}

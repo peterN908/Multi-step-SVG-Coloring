@@ -1,0 +1,6 @@
+step,name,Icon changed,Color Changed,size,mse,psnr,diff_path
+1,output_00,beer,yellow,257,965.1963138580322,18.284647062243792,/Users/peternicholas/Documents/Code/ColouringBookEnv/sample_data_and_benchmarking/gemini_20_eval/comp_0001/diffs/diff_00.png
+2,output_01,worm,green,147,1810.7101259231567,15.55231430591575,/Users/peternicholas/Documents/Code/ColouringBookEnv/sample_data_and_benchmarking/gemini_20_eval/comp_0001/diffs/diff_01.png
+3,output_02,cat,green,278,783.8655322392782,19.188387925905722,/Users/peternicholas/Documents/Code/ColouringBookEnv/sample_data_and_benchmarking/gemini_20_eval/comp_0001/diffs/diff_02.png
+4,output_03,fish,purple,214,1960.584077835083,15.206948895150973,/Users/peternicholas/Documents/Code/ColouringBookEnv/sample_data_and_benchmarking/gemini_20_eval/comp_0001/diffs/diff_03.png
+overall,overall,,,,1380.0890124638875,17.05807454730406,

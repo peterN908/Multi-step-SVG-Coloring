@@ -1,0 +1,132 @@
+{
+  "config": {
+    "canvas_width": 1024,
+    "canvas_height": 1024,
+    "min_icon_px": 100,
+    "max_icon_px": 356,
+    "max_icons": 9,
+    "header_height": 72,
+    "background_rgba": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "guidance_enabled": true,
+    "guidance_height": 40,
+    "guidance_text": "EDIT BELOW HERE ONLY",
+    "heading_enabled": true,
+    "heading_height": 36,
+    "heading_text": "GUIDANCE FOR COLORING",
+    "sample_enabled": true,
+    "sample_height": 90,
+    "sample_fill_rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "items": [
+    {
+      "name": "cat",
+      "x": 296,
+      "y": 515,
+      "size": 230
+    },
+    {
+      "name": "flower",
+      "x": 801,
+      "y": 820,
+      "size": 181
+    },
+    {
+      "name": "carrot",
+      "x": 779,
+      "y": 371,
+      "size": 118
+    },
+    {
+      "name": "egg",
+      "x": 143,
+      "y": 286,
+      "size": 206
+    },
+    {
+      "name": "paw-print",
+      "x": 904,
+      "y": 697,
+      "size": 110
+    },
+    {
+      "name": "plane",
+      "x": 555,
+      "y": 499,
+      "size": 288
+    },
+    {
+      "name": "panda",
+      "x": 0,
+      "y": 510,
+      "size": 242
+    },
+    {
+      "name": "rabbit",
+      "x": 266,
+      "y": 756,
+      "size": 258
+    },
+    {
+      "name": "bird",
+      "x": 460,
+      "y": 280,
+      "size": 200
+    }
+  ],
+  "base": "simple_benchmark_dataset/comp_0008/base.png",
+  "instructions": [
+    {
+      "text": "make the cat yellow - fill only - keep the outline black",
+      "icon": "cat",
+      "color_name": "yellow",
+      "color_rgb": [
+        255,
+        215,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0008/target_00.png"
+    },
+    {
+      "text": "make the panda orange - fill only - keep the outline black",
+      "icon": "panda",
+      "color_name": "orange",
+      "color_rgb": [
+        255,
+        165,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0008/target_01.png"
+    },
+    {
+      "text": "make the flower orange - fill only - keep the outline black",
+      "icon": "flower",
+      "color_name": "orange",
+      "color_rgb": [
+        255,
+        165,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0008/target_02.png"
+    },
+    {
+      "text": "make the rabbit green - fill only - keep the outline black",
+      "icon": "rabbit",
+      "color_name": "green",
+      "color_rgb": [
+        0,
+        255,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0008/target_03.png"
+    }
+  ]
+}

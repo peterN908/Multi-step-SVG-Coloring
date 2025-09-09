@@ -1,0 +1,114 @@
+{
+  "config": {
+    "canvas_width": 1024,
+    "canvas_height": 1024,
+    "min_icon_px": 100,
+    "max_icon_px": 356,
+    "max_icons": 9,
+    "header_height": 72,
+    "background_rgba": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "guidance_enabled": true,
+    "guidance_height": 40,
+    "guidance_text": "EDIT BELOW HERE ONLY",
+    "heading_enabled": true,
+    "heading_height": 36,
+    "heading_text": "GUIDANCE FOR COLORING",
+    "sample_enabled": true,
+    "sample_height": 90,
+    "sample_fill_rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "items": [
+    {
+      "name": "car",
+      "x": 484,
+      "y": 410,
+      "size": 317
+    },
+    {
+      "name": "paw-print",
+      "x": 155,
+      "y": 315,
+      "size": 220
+    },
+    {
+      "name": "leaf",
+      "x": 95,
+      "y": 587,
+      "size": 332
+    },
+    {
+      "name": "flower",
+      "x": 792,
+      "y": 785,
+      "size": 104
+    },
+    {
+      "name": "beer",
+      "x": 459,
+      "y": 770,
+      "size": 229
+    },
+    {
+      "name": "carrot",
+      "x": 891,
+      "y": 610,
+      "size": 130
+    }
+  ],
+  "base": "simple_benchmark_dataset/comp_0004/base.png",
+  "instructions": [
+    {
+      "text": "make the flower yellow - fill only - keep the outline black",
+      "icon": "flower",
+      "color_name": "yellow",
+      "color_rgb": [
+        255,
+        215,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0004/target_00.png"
+    },
+    {
+      "text": "make the leaf blue - fill only - keep the outline black",
+      "icon": "leaf",
+      "color_name": "blue",
+      "color_rgb": [
+        65,
+        105,
+        225
+      ],
+      "output": "simple_benchmark_dataset/comp_0004/target_01.png"
+    },
+    {
+      "text": "make the carrot blue - fill only - keep the outline black",
+      "icon": "carrot",
+      "color_name": "blue",
+      "color_rgb": [
+        65,
+        105,
+        225
+      ],
+      "output": "simple_benchmark_dataset/comp_0004/target_02.png"
+    },
+    {
+      "text": "make the paw-print red - fill only - keep the outline black",
+      "icon": "paw-print",
+      "color_name": "red",
+      "color_rgb": [
+        255,
+        0,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0004/target_03.png"
+    }
+  ]
+}

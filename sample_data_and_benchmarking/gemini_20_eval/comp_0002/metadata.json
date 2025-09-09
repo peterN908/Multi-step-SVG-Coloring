@@ -1,0 +1,120 @@
+{
+  "config": {
+    "canvas_width": 1024,
+    "canvas_height": 1024,
+    "min_icon_px": 100,
+    "max_icon_px": 356,
+    "max_icons": 9,
+    "header_height": 72,
+    "background_rgba": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "guidance_enabled": true,
+    "guidance_height": 40,
+    "guidance_text": "EDIT BELOW HERE ONLY",
+    "heading_enabled": true,
+    "heading_height": 36,
+    "heading_text": "GUIDANCE FOR COLORING",
+    "sample_enabled": true,
+    "sample_height": 90,
+    "sample_fill_rgb": [
+      255,
+      0,
+      0
+    ]
+  },
+  "items": [
+    {
+      "name": "apple",
+      "x": 662,
+      "y": 642,
+      "size": 295
+    },
+    {
+      "name": "plane",
+      "x": 591,
+      "y": 273,
+      "size": 330
+    },
+    {
+      "name": "squirrel",
+      "x": 98,
+      "y": 870,
+      "size": 141
+    },
+    {
+      "name": "fish",
+      "x": 381,
+      "y": 328,
+      "size": 175
+    },
+    {
+      "name": "rabbit",
+      "x": 294,
+      "y": 659,
+      "size": 284
+    },
+    {
+      "name": "worm",
+      "x": 81,
+      "y": 334,
+      "size": 250
+    },
+    {
+      "name": "cat",
+      "x": 108,
+      "y": 731,
+      "size": 130
+    }
+  ],
+  "base": "simple_benchmark_dataset/comp_0002/base.png",
+  "instructions": [
+    {
+      "text": "make the rabbit yellow - fill only - keep the outline black",
+      "icon": "rabbit",
+      "color_name": "yellow",
+      "color_rgb": [
+        255,
+        215,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0002/target_00.png"
+    },
+    {
+      "text": "make the cat purple - fill only - keep the outline black",
+      "icon": "cat",
+      "color_name": "purple",
+      "color_rgb": [
+        160,
+        32,
+        240
+      ],
+      "output": "simple_benchmark_dataset/comp_0002/target_01.png"
+    },
+    {
+      "text": "make the plane yellow - fill only - keep the outline black",
+      "icon": "plane",
+      "color_name": "yellow",
+      "color_rgb": [
+        255,
+        215,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0002/target_02.png"
+    },
+    {
+      "text": "make the apple orange - fill only - keep the outline black",
+      "icon": "apple",
+      "color_name": "orange",
+      "color_rgb": [
+        255,
+        165,
+        0
+      ],
+      "output": "simple_benchmark_dataset/comp_0002/target_03.png"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "vf-svg-coloring"
+version = "0.0.1"
+description = "Multi-turn SVG coloring environment for Verifiers/prime-rl"
+readme = "README.md"
+authors = [{name = "Your Name", email = "you@example.com"}]
+requires-python = ">=3.10"
+dependencies = [
+"verifiers>=0.1.0", # core env + ToolEnv/GRPO/CLI
+"datasets>=2.18.0", # HF Dataset
+"Pillow>=10.0.0", # optional utilities
+"lxml>=5.0.0", # robust XML handling for SVG id selection
+"requests>=2.31.0", # fetch SVGs from lucide.dev
+"cairosvg>=2.7.0" # render SVGs to PNG
+,"google-genai>=0.3.0" # Gemini client for image generation
+,"python-dotenv>=1.0.1" # load .env for API keys
+,"openai>=1.0.0" # OpenAI gpt-image-1 support
+,"matplotlib>=3.8.0" # summary plots
+]
+
+
+[project.optional-dependencies]
+render = [
+"cairosvg>=2.7.0" # kept for compatibility
+]
+test = [
+"pytest>=7.0.0",
+"pytest-cov>=4.0.0"
+]
+
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.entry-points."verifiers.environments"]
+"vf-svg-coloring" = "vf_svg_coloring.load_environment:load_vf_svg_coloring"
+"vf-svg-coloring:gated" = "vf_svg_coloring.load_environment:load_vf_svg_coloring_gated"
+
+[project.scripts]
+ColorSVGEnv = "ColorSVGEnv.cli:main"
