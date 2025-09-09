@@ -13,13 +13,13 @@ Process:
 ## Sample Data and results
 
 ### Base Image
-![Base image](images/base.png)
+<img src="images/base.png" alt="Base image" width="600">
 
 ### Target vs Actual outcomes
-![Target vs actual outcomes](images/Steps.png)
+<img src="images/Steps.png" alt="Target vs actual outcomes" width="600">
 
 ### Gemini Flash 2.0 vs 2.5
-![Gemini Flash 2.0 vs 2.5](images/gemini_2.0_vs_2.5.png)
+<img src="images/gemini_2.0_vs_2.5.png" alt="Gemini Flash 2.0 vs 2.5" width="600">
 *As measured across 10 instances with 4 steps in each.*
 
 A small sample dataset is provided in [sample_data_and_benchmarking](sample_data_and_benchmarking/)
