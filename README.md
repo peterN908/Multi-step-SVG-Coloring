@@ -13,10 +13,10 @@ Process:
 ## Sample Data and results
 
 ### Base Image
-<img src="images/base.png" alt="Base image" width="600">
+<img src="images/base.png" alt="Base image" width="400">
 
 ### Target vs Actual outcomes
-<img src="images/Steps.png" alt="Target vs actual outcomes" width="600">
+<img src="images/Steps.png" alt="Target vs actual outcomes" width="700">
 
 ### Gemini Flash 2.0 vs 2.5
 <img src="images/gemini_2.0_vs_2.5.png" alt="Gemini Flash 2.0 vs 2.5" width="600">
